@@ -1,0 +1,18 @@
+:root {
+  --bg: #0A0E17;
+  --panel: #8B949E;
+  --text: #B8FF00;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --psize: 24px;
+  --asize: 16px;
+}
+
+body {
+  margin: 0px;
+  background-color: #0A0E17;
+}
+
+
