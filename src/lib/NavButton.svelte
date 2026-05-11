@@ -1,14 +1,14 @@
 <script lang="ts">
-  let { name, link }: {name: string, link: string} = $props();
+    let { name, link }: { name: string; link: string } = $props();
 </script>
 
 <a class="navbutton" href={link}>{name}</a>
 
 <style>
-  .navbutton {
-    margin: 11px;
-    color: var(--text);
-    font-size: var(--asize);
-  }
-
+    @import "./../app.css";
+    .navbutton {
+        color: var(--text);
+        font-size: var(--asize);
+        font-family: var(--mono);
+    }
 </style>

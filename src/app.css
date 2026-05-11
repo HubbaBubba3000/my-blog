@@ -1,18 +1,48 @@
 :root {
-  --bg: #0A0E17;
-  --panel: #8B949E;
-  --text: #B8FF00;
+    --bg: #0a0e17;
+    --panel: #484d52;
+    --text: #b8ff00;
+    --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+    --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, Consolas, monospace;
+    --psize: 24px;
+    --asize: 18px;
+    --bg-image: "./assets/BG.png";
+}
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-  --psize: 24px;
-  --asize: 16px;
+* {
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0px;
-  background-color: #0A0E17;
+    margin: 0;
+    background-color: var(--bg);
 }
 
+header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* 👈 Pushes nav to the bottom */
+    padding: 0.5rem 2rem 0 2rem;
+    background: var(--panel);
+    min-height: 80px;
+}
 
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* Aligns buttons inside nav to its bottom */
+    gap: 2rem;
+    width: fit-content;
+}
+
+.logo {
+    position: absolute;
+    left: 50px;
+    align-self: flex-start;
+    color: var(--text);
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 32px;
+}
